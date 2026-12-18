@@ -1,0 +1,51 @@
+{
+  "estimate_before_proposals": {
+    "agent": "budget",
+    "feasible": true,
+    "min_total": 6240,
+    "min_unconstrained": 6240,
+    "local_total": 0,
+    "docs_total": 0,
+    "local_pp": 0,
+    "docs_pp": 0,
+    "limit": 17500,
+    "caps": {
+      "ran": 3200
+    },
+    "reserve": 1750.0,
+    "reserve_pp": {
+      "ran": 320.0
+    },
+    "summary": "אומדן מינימום קבוע (טיסות+לינה+מסמכים) 6,240 ₪ מתוך 17500"
+  },
+  "review": {
+    "agent": "budget",
+    "total": 21825,
+    "by_category": {
+      "transport": 2800,
+      "lodging": 9600,
+      "activities": 9425,
+      "documents": 0,
+      "local_transport": 0
+    },
+    "per_traveler": {
+      "noa": 4685,
+      "dana": 4285,
+      "itai": 4285,
+      "ran": 4285,
+      "yael": 4285
+    },
+    "verdict": "veto",
+    "problems": [
+      "העלות 21,825 ₪ חורגת מהתקציב 17,500 ₪ ב-4,325 ₪",
+      "רן: העלות האישית 4,285 ₪ חורגת מהתקרה 3,200 ₪"
+    ],
+    "remedy": {
+      "activities_cap_total": 5100.0,
+      "activities_person_cap": {
+        "ran": 840.0
+      }
+    },
+    "summary": "העלות 21,825 ₪ חורגת מהתקציב 17,500 ₪ ב-4,325 ₪; רן: העלות האישית 4,285 ₪ חורגת מהתקרה 3,200 ₪"
+  }
+}

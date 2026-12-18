@@ -1,0 +1,73 @@
+{
+  "agent": "logistics",
+  "transport": [
+    {
+      "transport_id": "T-ETH-F1",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-R2",
+      "date": "2027-03-15",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-3",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "itai"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "arrive_min": 535,
+    "leave_min": 960,
+    "transport_total": 2800,
+    "lodging_total": 6120.0,
+    "total": 8920.0,
+    "quiet_hits": 1,
+    "split_hotels": 2
+  },
+  "summary": "טיסה פנימית תל אביב לאילת (בוקר) הלוך וטיסה פנימית אילת לתל אביב (ערב) חזור; מלון \"ים סוף\", אכסניית \"הר\""
+}

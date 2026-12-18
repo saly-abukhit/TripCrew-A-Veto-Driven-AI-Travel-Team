@@ -1,0 +1,31 @@
+{
+  "scenario_id": "s2",
+  "destination": "ETH",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "window": {
+    "arrive_min": 535,
+    "leave_min": 960
+  },
+  "hints": {
+    "bans": [
+      [
+        "A-ETH-03",
+        "dana"
+      ]
+    ],
+    "ban_global": [
+      "A-ETH-05",
+      "A-ETH-09"
+    ],
+    "cap_total": 5100,
+    "pcaps": {
+      "ran": 1100
+    }
+  }
+}

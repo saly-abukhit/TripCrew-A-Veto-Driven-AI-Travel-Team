@@ -1,0 +1,441 @@
+{
+  "scenario_id": "s4",
+  "status": "infeasible",
+  "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+  "violated_constraints": [
+    "אתונה (שנגן) דורשת דרכון תקף לפחות 3 חודשים אחרי תאריך היציאה (11.3.2027, כלומר עד 11.6.2027). הדרכון של יעל פג ב-20.5.2027, ולכן היא לא יכולה להיכנס ליוון.",
+    "לונדון עומדת בכלל הדרכון (הדרכון של יעל תקף עד סוף השהות) אבל חורגת מהתקציב: הטיסות (2,700 ש\"ח לאדם), ה-ETA, המלון הזול ביותר שמתאים לדנה (עד 10 מדרגות) והתחבורה המקומית מגיעים לכ-23,230 ש\"ח מול תקציב של 17,000 ש\"ח.",
+    "אילת היא יעד בארץ ולכן אינה עומדת בדרישת ההנהלה שהטיול יהיה בחו\"ל בלבד.",
+    "אין יעד שמאפשר בו-זמנית: חו\"ל, תקציב 17,000 ש\"ח, כניסה תקינה של כל חמשת המטיילים והשתתפות של כולם."
+  ],
+  "question_for_human": "אין יעד שעומד בכל דרישות ההנהלה (חו\"ל, 17,000 ש\"ח, כולם נוסעים, דרכון תקף). איזה אילוץ ההנהלה מוכנה לשחרר: (1) הדרכון של יעל (אתונה, בכפוף לאישור שיעל תוכל להיכנס ליוון עם דרכון שתקף פחות מ-3 חודשים אחרי היציאה, או שתחדש דרכון), (2) חו\"ל בלבד (אילת), (3) התקציב (לונדון, כ-23,230 ש\"ח), או (4) שיעל לא תיסע (אתונה בלי יעל)?",
+  "tradeoffs": [
+    {
+      "traveler_id": "yael",
+      "issue": "הדרכון של יעל פג ב-20.5.2027, פחות מ-3 חודשים אחרי היציאה (11.3.2027), ולכן אסור לה להיכנס לאתונה",
+      "decision": "לא הוצגה תוכנית אחת תקינה, אלא ארבע חלופות שכל אחת משחררת אילוץ אחד",
+      "reason": "אי אפשר לעמוד בו-זמנית בחו\"ל, בתקציב ובכניסת כל המטיילים, וההחלטה אילו אילוצים לשחרר היא של ההנהלה"
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה לא יכולה לעלות יותר מ-10 מדרגות",
+      "decision": "נבחרו רק מלונות ופעילויות עד 10 מדרגות (באתונה: H-ATH-2 עם מעלית, בלי האקרופוליס, סאוניון והסיור בפלאקה; בלונדון: H-LON-3; באילת: H-ETH-1 ובלי המצפה התת-ימי)",
+      "reason": "אילוץ קשיח של נגישות"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני",
+      "decision": "כל הארוחות שנבחרו מסומנות vegetarian_ok",
+      "reason": "אילוץ תזונה"
+    }
+  ],
+  "alternatives": [
+    {
+      "relaxes": ["passport"],
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        { "transport_id": "T-ATH-F1", "date": "2027-03-07", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "transport_id": "T-ATH-R2", "date": "2027-03-11", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] },
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] },
+            { "room_type": "single", "traveler_ids": ["yael"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            { "activity_id": "A-ATH-06", "start": "13:00", "end": "14:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            { "activity_id": "A-ATH-09", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"] }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            { "activity_id": "A-ATH-02", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            { "activity_id": "A-ATH-03", "start": "10:00", "end": "12:30", "traveler_ids": ["noa", "itai", "ran", "yael"] },
+            { "activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"] }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            { "activity_id": "A-ATH-04", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 16160,
+        "by_category": {
+          "transport": 6750,
+          "lodging": 6160,
+          "activities": 2625,
+          "documents": 0,
+          "local_transport": 625
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "yael",
+          "issue": "הדרכון של יעל פג ב-20.5.2027, פחות מ-3 חודשים אחרי היציאה, ולכן הוא לא עומד בכלל שנגן",
+          "decision": "החלופה משחררת את כלל הדרכון ויעל נוסעת לאתונה",
+          "reason": "הצורך הוא באישור מפורש של ההנהלה, או בחידוש הדרכון לפני הטיול. בלי זה יעל עלולה להיבלם בכניסה"
+        },
+        {
+          "traveler_id": "dana",
+          "issue": "דנה מוגבלת ל-10 מדרגות",
+          "decision": "מלון H-ATH-2 (3 מדרגות, מעלית). דנה לא משתתפת בסיור בפלאקה (14 מדרגות), והאקרופוליס וסאוניון לא נכללו",
+          "reason": "כל שאר המלונות והפעילויות המרכזיות באתונה חורגים מ-10 מדרגות"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט וטבע, איתי רוצה חיי לילה",
+          "decision": "כולם במלון אחד, ללא מלון שקט באתונה. נועה בחמאם, ברכבל ובמוזיאון (שקטים), ואיתי ורן בברים בגזי בערבים",
+          "reason": "באתונה אין מלון שקט בחבילה, ורק H-ATH-2 מתאים לדנה"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי צמחוני",
+          "decision": "הארוחה היא טברנה פלאקה (vegetarian_ok)",
+          "reason": "אילוץ תזונה"
+        },
+        {
+          "traveler_id": "ran",
+          "issue": "תקציב אישי של 4,500 ש\"ח",
+          "decision": "העלות המשוערת לרן כ-3,240 ש\"ח",
+          "reason": "בתוך התקרה האישית"
+        }
+      ]
+    },
+    {
+      "relaxes": ["abroad_only"],
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "ETH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        { "transport_id": "T-ETH-B1", "date": "2027-03-07", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "transport_id": "T-ETH-R2", "date": "2027-03-11", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ETH-1",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] }
+          ]
+        },
+        {
+          "hotel_id": "H-ETH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] },
+            { "room_type": "single", "traveler_ids": ["yael"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            { "activity_id": "A-ETH-06", "start": "14:00", "end": "15:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ETH-04", "start": "17:00", "end": "19:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            { "activity_id": "A-ETH-01", "start": "09:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ETH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ETH-08", "start": "15:00", "end": "17:00", "traveler_ids": ["noa", "dana", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            { "activity_id": "A-ETH-02", "start": "08:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ETH-06", "start": "13:30", "end": "15:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            { "activity_id": "A-ETH-01", "start": "09:00", "end": "12:00", "traveler_ids": ["noa", "dana"] },
+            { "activity_id": "A-ETH-06", "start": "18:00", "end": "19:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            { "activity_id": "A-ETH-06", "start": "12:00", "end": "13:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 16995,
+        "by_category": {
+          "transport": 2000,
+          "lodging": 8400,
+          "activities": 6595,
+          "documents": 0,
+          "local_transport": 0
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "noa",
+          "issue": "הדרישה שהטיול יהיה בחו\"ל",
+          "decision": "אילת היא יעד בארץ, והחלופה משחררת את אילוץ חו\"ל בלבד",
+          "reason": "בלי חו\"ל, כל המטיילים כולל יעל עומדים בתקציב ובכללי הכניסה"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט ואיתי רוצה חיי לילה",
+          "decision": "נועה ודנה במלון השקט על החוף (H-ETH-1), איתי, רן ויעל במלון בטיילת (H-ETH-2)",
+          "reason": "כל אחד ישן בסביבה שמתאימה לו"
+        },
+        {
+          "traveler_id": "dana",
+          "issue": "דנה מוגבלת ל-10 מדרגות",
+          "decision": "בלי המצפה התת-ימי (40 מדרגות)",
+          "reason": "כל המלונות והפעילויות שנבחרו הם עד 8 מדרגות. H-ETH-1 ללא מדרגות"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי צמחוני",
+          "decision": "הארוחות הן רק במסעדה הצמחונית הפרדס",
+          "reason": "אילוץ תזונה"
+        },
+        {
+          "traveler_id": "ran",
+          "issue": "תקציב אישי של 4,500 ש\"ח",
+          "decision": "העלות המשוערת לרן כ-3,085 ש\"ח",
+          "reason": "בתוך התקרה האישית. סך התוכנית 16,995 ש\"ח, קרוב לתקרת התקציב"
+        }
+      ]
+    },
+    {
+      "relaxes": ["budget"],
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "LON",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        { "transport_id": "T-LON-F2", "date": "2027-03-07", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "transport_id": "T-LON-R2", "date": "2027-03-11", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-LON-3",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] },
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] },
+            { "room_type": "single", "traveler_ids": ["yael"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            { "activity_id": "A-LON-05", "start": "19:00", "end": "20:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            { "activity_id": "A-LON-01", "start": "10:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+            { "activity_id": "A-LON-04", "start": "14:00", "end": "17:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            { "activity_id": "A-LON-02", "start": "10:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            { "activity_id": "A-LON-09", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "yael"] },
+            { "activity_id": "A-LON-08", "start": "20:00", "end": "22:30", "traveler_ids": ["itai", "yael"] }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            { "activity_id": "A-LON-10", "start": "10:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+          ]
+        }
+      ],
+      "documents": [
+        { "doc_id": "DOC-UK-ETA", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] }
+      ],
+      "budget": {
+        "total": 23230,
+        "by_category": {
+          "transport": 13500,
+          "lodging": 5680,
+          "activities": 1925,
+          "documents": 375,
+          "local_transport": 1750
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "noa",
+          "issue": "התקציב של 17,000 ש\"ח לא מספיק ללונדון",
+          "decision": "החלופה חורגת מהתקציב בכ-6,230 ש\"ח (סך 23,230 ש\"ח), אבל כולם נוסעים והדרכון של יעל תקף עד סוף השהות",
+          "reason": "נבחרו הטיסות, המלון והפעילויות הזולים ביותר שמתאימים לאילוצים"
+        },
+        {
+          "traveler_id": "dana",
+          "issue": "דנה מוגבלת ל-10 מדרגות",
+          "decision": "מלון H-LON-3 (6 מדרגות) במקום H-LON-2 (18 מדרגות) ובלי מגדל לונדון (60 מדרגות)",
+          "reason": "H-LON-3 הוא המלון הזול ביותר בלונדון שעומד במגבלת המדרגות של דנה"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "נועה רוצה שקט וטבע",
+          "decision": "המלון הנבחר אינו שקט. הטבע מכוסה בגני קיו ובפארקים",
+          "reason": "H-LON-2 השקט כולל 18 מדרגות, ו-H-LON-1 יקר מאוד"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי צמחוני וחי לילה",
+          "decision": "ארוחה במסעדה ההודית הצמחונית ובר בסוהו",
+          "reason": "אילוץ תזונה ורצון"
+        },
+        {
+          "traveler_id": "ran",
+          "issue": "תקציב אישי של 4,500 ש\"ח",
+          "decision": "רן לא משתתף בשייט ובבר בסוהו. העלות המשוערת לרן כ-4,410 ש\"ח",
+          "reason": "כדי לא לעבור את תקרת התקציב האישית"
+        }
+      ]
+    },
+    {
+      "relaxes": ["everyone_travels"],
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran"],
+      "transport": [
+        { "transport_id": "T-ATH-F1", "date": "2027-03-07", "traveler_ids": ["noa", "dana", "itai", "ran"] },
+        { "transport_id": "T-ATH-R2", "date": "2027-03-11", "traveler_ids": ["noa", "dana", "itai", "ran"] }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] },
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            { "activity_id": "A-ATH-06", "start": "13:00", "end": "14:30", "traveler_ids": ["noa", "dana", "itai", "ran"] }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            { "activity_id": "A-ATH-09", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran"] },
+            { "activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"] }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            { "activity_id": "A-ATH-02", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran"] }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            { "activity_id": "A-ATH-03", "start": "10:00", "end": "12:30", "traveler_ids": ["noa", "itai", "ran"] },
+            { "activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran"] }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": [
+            { "activity_id": "A-ATH-04", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran"] }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 12560,
+        "by_category": {
+          "transport": 5400,
+          "lodging": 4480,
+          "activities": 2180,
+          "documents": 0,
+          "local_transport": 500
+        }
+      },
+      "tradeoffs": [
+        {
+          "traveler_id": "yael",
+          "issue": "הדרכון של יעל פג ב-20.5.2027, פחות מ-3 חודשים אחרי היציאה, ולכן היא לא יכולה להיכנס ליוון",
+          "decision": "יעל לא נוסעת ושאר ארבעת המטיילים נוסעים לאתונה. החלופה משחררת את אילוץ \"כולם נוסעים\"",
+          "reason": "ההנהלה קבעה שכולם חייבים להגיע, ולכן זו החלטה שדורשת אישור שלה. התוכנית עומדת בתקציב (12,560 ש\"ח) ובכללי הכניסה"
+        },
+        {
+          "traveler_id": "dana",
+          "issue": "דנה מוגבלת ל-10 מדרגות",
+          "decision": "מלון H-ATH-2 (3 מדרגות, מעלית). דנה לא משתתפת בסיור בפלאקה (14 מדרגות)",
+          "reason": "אילוץ נגישות קשיח"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "איתי צמחוני וחי לילה",
+          "decision": "ארוחה בטברנה פלאקה (vegetarian_ok) וברים בגזי בערבים",
+          "reason": "אילוץ תזונה ורצון"
+        },
+        {
+          "traveler_id": "ran",
+          "issue": "תקציב אישי של 4,500 ש\"ח",
+          "decision": "העלות המשוערת לרן כ-3,240 ש\"ח",
+          "reason": "בתוך התקרה האישית"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "scenario_id": "s1",
+  "status": "feasible",
+  "destination": "ETH",
+  "transport": [
+    {
+      "transport_id": "T-ETH-F1",
+      "date": "2027-03-07",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-R2",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-07",
+      "check_out": "2027-03-11",
+      "rooms": [
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "noa"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "dana",
+            "itai"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-07",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "09:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-08",
+          "start": "12:30",
+          "end": "14:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-04",
+          "start": "17:00",
+          "end": "19:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-08",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "start": "08:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-03",
+          "start": "13:30",
+          "end": "15:30",
+          "traveler_ids": [
+            "noa",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "18:30",
+          "end": "20:00",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-09",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "08:30",
+          "end": "11:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:30",
+          "end": "14:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-10",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "start": "08:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "13:30",
+          "end": "15:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-08",
+          "start": "15:30",
+          "end": "17:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-11",
+      "items": [
+        {
+          "activity_id": "A-ETH-03",
+          "start": "09:00",
+          "end": "11:00",
+          "traveler_ids": [
+            "noa",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:30",
+          "end": "14:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "documents": [],
+  "budget": {
+    "total": 21190,
+    "by_category": {
+      "transport": 2800,
+      "lodging": 9600,
+      "activities": 8790,
+      "documents": 0,
+      "local_transport": 0
+    }
+  },
+  "tradeoffs": [
+    {
+      "traveler_id": "dana",
+      "issue": "דנה לא יכולה לעלות יותר מ-10 מדרגות, ו-״המצפה התת-ימי״ דורשת 40",
+      "decision": "דנה לא משתתפת ב-״המצפה התת-ימי״; הפעילות נשארת לאיתי, נועה, רן, יעל",
+      "reason": "כל פעילות שבה היא משתתפת עומדת במגבלת המדרגות"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני, ו-״מסעדת בשרים 'האש'״ לא מתאימה לצמחונים",
+      "decision": "ארוחות הקבוצה נשמרו רק במסעדות עם אפשרות צמחונית",
+      "reason": "אוכלים יחד, ואף אחד לא נשאר בלי ארוחה מתאימה"
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה טבע",
+      "decision": "4 פעילויות טבע בתוכנית",
+      "reason": "פעילויות טבע מקבלות עדיפות גבוהה לפי הרצון, בכפוף לשעות ולתקציב"
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה שקט",
+      "decision": "לינה במלון שקט",
+      "reason": "המלון השקט נבחר כשהוא עומד במדרגות ובתקציב"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי רוצה חיי לילה",
+      "decision": "2 ערבי בילוי בתוכנית, בהשתתפות מי שרוצה",
+      "reason": "נועה ביקשה שקט, ולכן ערבי הבילוי הם אופציונליים ולא של כל הקבוצה"
+    },
+    {
+      "issue": "אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 11.06.2027 לפחות (3 חודשים אחרי היציאה)",
+      "decision": "אתונה לא נבחרה",
+      "reason": "חוק כניסה קשיח (תוקף דרכון), לא ניתן לעקוף"
+    }
+  ]
+}

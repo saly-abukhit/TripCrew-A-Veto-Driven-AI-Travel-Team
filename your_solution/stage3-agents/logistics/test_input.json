@@ -1,0 +1,18 @@
+{
+  "scenario_id": "s2",
+  "destination": "ETH",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "hints": {
+    "total_cap": 9000,
+    "person_cap": {
+      "ran": 1900
+    },
+    "banned_hotels": {}
+  }
+}

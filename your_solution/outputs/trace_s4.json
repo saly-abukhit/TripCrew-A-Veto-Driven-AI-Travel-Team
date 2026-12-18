@@ -1,0 +1,539 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח משימה ל-5 מטיילים, תקציב 17,000 ₪, יעד בחו\"ל בלבד; בודק את היעדים אילת, אתונה, לונדון",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "אילת: ההנהלה דורשת יעד בחו\"ל, ואילת בארץ",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 3,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 11.06.2027 לפחות (3 חודשים אחרי היציאה)",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 4,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "לונדון: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 5,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,000 ₪",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 6,
+    "agent": "travel_agent",
+    "action": "escalate",
+    "summary": "אף יעד לא עומד בכל האילוצים (אילת: ההנהלה דורשת יעד בחו\"ל, ואילת בארץ; אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 11.06.2027 לפחות (3 חודשים אחרי היציאה); לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,000 ₪). לא ממציא פתרון: בונה חלופות מלאות שמשחררות אילוץ אחד ופונה לנועה",
+    "round": 3
+  },
+  {
+    "step": 7,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בונה חלופה מלאה שמשחררת רק את האילוץ 'budget'",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: budget] אילת: ההנהלה דורשת יעד בחו\"ל, ואילת בארץ",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 9,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: budget] אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 11.06.2027 לפחות (3 חודשים אחרי היציאה)",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 10,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: budget] לונדון: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 11,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: budget] לונדון: אומדן מינימום קבוע (טיסות+לינה+מסמכים) 21,305 ₪ מתוך 23900",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 12,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "[חלופה: budget] לונדון: טיסה ללונדון (בוקר) הלוך וטיסה מלונדון (ערב) חזור; בית בוטיק בנוטינג היל, לודג' תקציבי בצ'לסי (21,520 ₪)",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 13,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "[חלופה: budget] לונדון: 12 פעילויות ב-5 ימים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 14,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "[חלופה: budget] לונדון: העלות 30,295 ₪ חורגת מהתקציב 23,900 ₪ ב-6,395 ₪",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 15,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: budget] לונדון: דנה: בר קוקטיילים בסוהו דורש 14 מדרגות (מקסימום 10); איתי צמחוני וסטייקהאוס בפאב לא מתאימה; דנה: מגדל לונדון דורש 60 מדרגות (מקסימום 10)",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 16,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "[חלופה: budget] לונדון: מחזיר לתיקון (logistics + itinerary) בעקבות הפסילות; סבב 2 מתוך 3",
+    "round": 2,
+    "destination": "LON"
+  },
+  {
+    "step": 17,
+    "agent": "logistics",
+    "action": "revise",
+    "summary": "[חלופה: budget] לונדון: טיסה ללונדון (אחה\"צ) הלוך וטיסה מלונדון (ערב) חזור; לודג' תקציבי בצ'לסי (19,180 ₪)",
+    "round": 2,
+    "destination": "LON"
+  },
+  {
+    "step": 18,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "[חלופה: budget] לונדון: 12 פעילויות ב-5 ימים, עם תקרת פעילויות 2,595 ₪, בלי הפריטים שנפסלו",
+    "round": 2,
+    "destination": "LON"
+  },
+  {
+    "step": 19,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: budget] לונדון: סה\"כ 22,470 ₪ מתוך 23,900",
+    "round": 2,
+    "destination": "LON"
+  },
+  {
+    "step": 20,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: budget] לונדון: מדרגות, תזונה, שעות פתיחה, חפיפות, זמני הגעה, כרטיסים ומיטות: הכול תקין",
+    "round": 2,
+    "destination": "LON"
+  },
+  {
+    "step": 21,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "חלופה 'budget': לונדון, 22,470 ₪",
+    "round": 2,
+    "destination": "LON"
+  },
+  {
+    "step": 22,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בונה חלופה מלאה שמשחררת רק את האילוץ 'abroad_only'",
+    "round": 1
+  },
+  {
+    "step": 23,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: abroad_only] אילת: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 24,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: abroad_only] אילת: אומדן מינימום קבוע (טיסות+לינה+מסמכים) 6,240 ₪ מתוך 17000",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 25,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "[חלופה: abroad_only] אילת: טיסה פנימית תל אביב לאילת (בוקר) הלוך וטיסה פנימית אילת לתל אביב (ערב) חזור; מלון \"ים סוף\" (12,400 ₪)",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 26,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "[חלופה: abroad_only] אילת: 14 פעילויות ב-5 ימים",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 27,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "[חלופה: abroad_only] אילת: העלות 22,300 ₪ חורגת מהתקציב 17,000 ₪ ב-5,300 ₪",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 28,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: abroad_only] אילת: דנה: המצפה התת-ימי דורש 40 מדרגות (מקסימום 10); איתי צמחוני ומסעדת בשרים \"האש\" לא מתאימה",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 29,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "[חלופה: abroad_only] אילת: מחזיר לתיקון (itinerary) בעקבות הפסילות; סבב 2 מתוך 3",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 30,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "[חלופה: abroad_only] אילת: 12 פעילויות ב-5 ימים, עם תקרת פעילויות 4,600 ₪, בלי הפריטים שנפסלו",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 31,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: abroad_only] אילת: סה\"כ 16,995 ₪ מתוך 17,000",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 32,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: abroad_only] אילת: מדרגות, תזונה, שעות פתיחה, חפיפות, זמני הגעה, כרטיסים ומיטות: הכול תקין",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 33,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: abroad_only] אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 11.06.2027 לפחות (3 חודשים אחרי היציאה)",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 34,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: abroad_only] לונדון: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 35,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "[חלופה: abroad_only] לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,000 ₪",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 36,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "חלופה 'abroad_only': אילת, 16,995 ₪",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 37,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בונה חלופה מלאה שמשחררת רק את האילוץ 'everyone_travels'",
+    "round": 1
+  },
+  {
+    "step": 38,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: everyone_travels] אילת: ההנהלה דורשת יעד בחו\"ל, ואילת בארץ",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 39,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "[חלופה: everyone_travels] אתונה: מוריד מהרשימה את יעל ומבקש בדיקה חוזרת",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 40,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: everyone_travels] אתונה: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 41,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: everyone_travels] אתונה: אומדן מינימום קבוע (טיסות+לינה+מסמכים) 9,140 ₪ מתוך 17000",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 42,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "[חלופה: everyone_travels] אתונה: טיסה לאתונה (בוקר) הלוך וטיסה מאתונה (ערב) חזור; מלון \"מטרופוליס\" עם מעלית (9,880 ₪)",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 43,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "[חלופה: everyone_travels] אתונה: 14 פעילויות ב-5 ימים",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 44,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: everyone_travels] אתונה: סה\"כ 16,960 ₪ מתוך 17,000",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 45,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: everyone_travels] אתונה: דנה: מקדש פוסידון בסאוניון דורש 34 מדרגות (מקסימום 10); דנה: סיור רגלי בפלאקה ובמונסטיראקי דורש 14 מדרגות (מקסימום 10); דנה: האקרופוליס דורש 220 מדרגות (מקסימום 10); איתי צמחוני וגריל \"סוולקי\" לא מתאימה",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 46,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "[חלופה: everyone_travels] אתונה: מחזיר לתיקון (itinerary) בעקבות הפסילות; סבב 2 מתוך 3",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 47,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "[חלופה: everyone_travels] אתונה: 13 פעילויות ב-5 ימים, בלי הפריטים שנפסלו",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 48,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: everyone_travels] אתונה: סה\"כ 15,870 ₪ מתוך 17,000",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 49,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: everyone_travels] אתונה: מדרגות, תזונה, שעות פתיחה, חפיפות, זמני הגעה, כרטיסים ומיטות: הכול תקין",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 50,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: everyone_travels] לונדון: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 51,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "[חלופה: everyone_travels] לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,000 ₪",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 52,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "חלופה 'everyone_travels': אתונה, 15,870 ₪",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 53,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "בונה חלופה מלאה שמשחררת רק את האילוץ 'passport'",
+    "round": 1
+  },
+  {
+    "step": 54,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: passport] אילת: ההנהלה דורשת יעד בחו\"ל, ואילת בארץ",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 55,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: passport] אתונה: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 56,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: passport] אתונה: אומדן מינימום קבוע (טיסות+לינה+מסמכים) 11,205 ₪ מתוך 17000",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 57,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "[חלופה: passport] אתונה: טיסה לאתונה (בוקר) הלוך וטיסה מאתונה (ערב) חזור; מלון \"מטרופוליס\" עם מעלית (12,910 ₪)",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 58,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "[חלופה: passport] אתונה: 13 פעילויות ב-5 ימים",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 59,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "[חלופה: passport] אתונה: העלות 21,360 ₪ חורגת מהתקציב 17,000 ₪ ב-4,360 ₪",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 60,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "[חלופה: passport] אתונה: דנה: מקדש פוסידון בסאוניון דורש 34 מדרגות (מקסימום 10); דנה: סיור רגלי בפלאקה ובמונסטיראקי דורש 14 מדרגות (מקסימום 10); דנה: האקרופוליס דורש 220 מדרגות (מקסימום 10); איתי צמחוני וגריל \"סוולקי\" לא מתאימה",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 61,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "[חלופה: passport] אתונה: מחזיר לתיקון (itinerary) בעקבות הפסילות; סבב 2 מתוך 3",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 62,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "[חלופה: passport] אתונה: 12 פעילויות ב-5 ימים, עם תקרת פעילויות 3,465 ₪, בלי הפריטים שנפסלו",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 63,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "[חלופה: passport] אתונה: סה\"כ 16,960 ₪ מתוך 17,000",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 64,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: passport] אתונה: מדרגות, תזונה, שעות פתיחה, חפיפות, זמני הגעה, כרטיסים ומיטות: הכול תקין",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 65,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "[חלופה: passport] לונדון: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 66,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "[חלופה: passport] לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,000 ₪",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 67,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "חלופה 'passport': אתונה, 16,960 ₪",
+    "round": 2,
+    "destination": "ATH"
+  },
+  {
+    "step": 68,
+    "agent": "travel_agent",
+    "action": "escalate",
+    "summary": "שואל את נועה: איזה אילוץ אפשר לשחרר כדי שהטיול יצא לפועל: להגדיל את התקציב, לוותר על הדרישה ליעד בחו\"ל, לצאת בלי המטייל שהדרכון שלו לא מתאים או לסכן כניסה עם דרכון שאינו תקף מספיק? (4 חלופות מלאות)",
+    "round": 3
+  }
+]

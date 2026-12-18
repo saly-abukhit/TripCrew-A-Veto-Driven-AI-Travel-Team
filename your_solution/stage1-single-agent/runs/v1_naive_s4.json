@@ -1,0 +1,394 @@
+{
+  "scenario_id": "s4",
+  "status": "infeasible",
+  "violated_constraints": [
+    "passport: הדרכון של יעל פג ב-2027-05-20, פחות משלושה חודשים אחרי תאריך היציאה מאתונה (2027-03-11). באזור שנגן נדרשים לפחות 3 חודשים, ולכן יעל לא יכולה להיכנס ליוון",
+    "budget: לונדון היא היעד היחיד בחו\"ל שיעל יכולה להיכנס אליו, אבל העלות המינימלית שלה לחמשת המטיילים (טיסות, ETA, תחבורה מקומית ולינה בחדרים הזולים שמתאימים לדנה) היא כ-21,305 שקל לפני פעילויות, מעל התקציב של 17,000 שקל",
+    "abroad_only: אילת אינה בחו\"ל ולכן אינה מותרת"
+  ],
+  "question_for_human": "אין יעד בחו\"ל שמתאים לכל חמשת המטיילים ושעומד גם בתקציב של 17,000 שקל. אתונה בתקציב אבל הדרכון של יעל לא מתאים, ולונדון מתאימה לכולם אבל עולה כ-22,530 שקל. איזה אילוץ ההנהלה מוכנה להקל: תקציב (לונדון לכולם), דרכון (אתונה לכולם, עם סיכון של סירוב כניסה ליעל), או ויתור על נסיעת יעל (אתונה לארבעה)?",
+  "alternatives": [
+    {
+      "relaxes": ["passport"],
+      "description": "אתונה לכל חמשת המטיילים. בתקציב. דורש לקבל סיכון בכניסה של יעל, כי הדרכון שלה לא עומד בדרישת 3 החודשים של שנגן",
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        },
+        {
+          "transport_id": "T-ATH-R1",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] },
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] },
+            { "room_type": "single", "traveler_ids": ["yael"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {
+              "activity_id": "A-ATH-06",
+              "start": "12:30",
+              "end": "14:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-08",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-ATH-04",
+              "start": "11:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-ATH-10",
+              "start": "19:00",
+              "end": "20:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-ATH-02",
+              "start": "10:00",
+              "end": "12:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": []
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 16310,
+        "by_category": {
+          "flights": 6500,
+          "lodging": 6160,
+          "local_transport": 625,
+          "activities": 3025
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "הדרכון של יעל",
+          "decision": "יעל נכללת בטיול לאתונה למרות שהדרכון שלה פג ב-2027-05-20",
+          "reason": "הדרישה היא 3 חודשים אחרי היציאה (עד 2027-06-11), והדרכון לא עומד בה. החלופה הזו מקלה את אילוץ הדרכון כדי שכולם יוכלו להגיע בתקציב"
+        },
+        {
+          "issue": "נגישות לדנה (עד 10 מדרגות)",
+          "decision": "מלון H-ATH-2 עם 3 מדרגות ומעלית, ופעילויות עד 8 מדרגות",
+          "reason": "הוצאו האקרופוליס, סאוניון וסיור הרגלי בפלאקה כי יש בהם יותר מ-10 מדרגות"
+        },
+        {
+          "issue": "איתי צמחוני",
+          "decision": "ארוחות רק בטברנה פלאקה ובמסעדת הגג, שתיהן מתאימות לצמחונים",
+          "reason": "גריל סוולקי אינו צמחוני"
+        },
+        {
+          "issue": "התקציב האישי של רן (4,500 שקל)",
+          "decision": "רן חולק חדר זוגי עם איתי",
+          "reason": "העלות המשוערת של רן כ-3,150 שקל, מתחת לתקציב האישי שלו"
+        },
+        {
+          "issue": "תקציב הקבוצה",
+          "decision": "טיסות בוקר הלוך וחזור בלי פעילויות ביום האחרון, ופעילויות מועטות",
+          "reason": "הסכום הכולל 16,310 שקל מתוך 17,000 שקל"
+        }
+      ]
+    },
+    {
+      "relaxes": ["budget"],
+      "description": "לונדון לכל חמשת המטיילים. כולם נכנסים, אבל התקציב חורג ב-5,530 שקל",
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "LON",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        {
+          "transport_id": "T-LON-F2",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        },
+        {
+          "transport_id": "T-LON-R2",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-LON-3",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] },
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] },
+            { "room_type": "single", "traveler_ids": ["yael"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": []
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-LON-01",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-LON-05",
+              "start": "13:30",
+              "end": "15:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-LON-02",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": [
+            {
+              "activity_id": "A-LON-04",
+              "start": "10:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            },
+            {
+              "activity_id": "A-LON-10",
+              "start": "14:00",
+              "end": "17:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+        }
+      ],
+      "budget": {
+        "total": 22530,
+        "by_category": {
+          "flights": 13500,
+          "lodging": 5680,
+          "local_transport": 1750,
+          "documents": 375,
+          "activities": 1225
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "חריגה מהתקציב",
+          "decision": "הסכום הכולל 22,530 שקל לעומת 17,000 שקל מאושרים",
+          "reason": "יעל יכולה להיכנס רק ללונדון, והיא היעד היקר ביותר. נבחרו הטיסות הזולות, המלון הזול ביותר שמתאים לדנה ופעילויות חינמיות בעיקר"
+        },
+        {
+          "issue": "נגישות לדנה (עד 10 מדרגות)",
+          "decision": "מלון H-LON-3 עם 6 מדרגות",
+          "reason": "H-LON-2 השקט כולל 18 מדרגות ולכן אינו מתאים לדנה. H-LON-1 מתאים אבל יקר יותר"
+        },
+        {
+          "issue": "חיי לילה לאיתי",
+          "decision": "אין פעילות לילה",
+          "reason": "הבר בסוהו כולל 14 מדרגות ואינו מתאים לדנה, והמופע בווסט אנד עולה 420 שקל לאדם ויחרוג יותר מהתקציב האישי של רן"
+        },
+        {
+          "issue": "התקציב האישי של רן (4,500 שקל)",
+          "decision": "רן חולק חדר זוגי עם איתי ומשתתף בפעילויות זולות",
+          "reason": "העלות המשוערת של רן כ-4,410 שקל, מתחת לתקציב האישי"
+        },
+        {
+          "issue": "איתי צמחוני",
+          "decision": "הארוחה היחידה היא במסעדה ההודית הצמחונית",
+          "reason": "הסטייקהאוס אינו צמחוני"
+        },
+        {
+          "issue": "יעל ודרכון ללונדון",
+          "decision": "יעל נכללת",
+          "reason": "בבריטניה הדרכון נדרש להיות תקף עד סוף השהות בלבד, והדרכון שלה תקף עד 2027-05-20"
+        }
+      ]
+    },
+    {
+      "relaxes": ["everyone_travels"],
+      "description": "אתונה לארבעה מטיילים בלי יעל. בתקציב ועומד בכל דרישות הדרכון",
+      "scenario_id": "s4",
+      "status": "feasible",
+      "destination": "ATH",
+      "traveler_ids": ["noa", "dana", "itai", "ran"],
+      "transport": [
+        {
+          "transport_id": "T-ATH-F1",
+          "date": "2027-03-07",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        },
+        {
+          "transport_id": "T-ATH-R1",
+          "date": "2027-03-11",
+          "traveler_ids": ["noa", "dana", "itai", "ran"]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ATH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            { "room_type": "double", "traveler_ids": ["noa", "dana"] },
+            { "room_type": "double", "traveler_ids": ["itai", "ran"] }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-07",
+          "items": [
+            {
+              "activity_id": "A-ATH-06",
+              "start": "12:30",
+              "end": "14:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            },
+            {
+              "activity_id": "A-ATH-08",
+              "start": "20:30",
+              "end": "23:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-08",
+          "items": [
+            {
+              "activity_id": "A-ATH-04",
+              "start": "11:00",
+              "end": "13:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            },
+            {
+              "activity_id": "A-ATH-10",
+              "start": "19:00",
+              "end": "20:30",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-09",
+          "items": [
+            {
+              "activity_id": "A-ATH-02",
+              "start": "10:00",
+              "end": "12:00",
+              "traveler_ids": ["noa", "dana", "itai", "ran"]
+            }
+          ]
+        },
+        {
+          "date": "2027-03-10",
+          "items": []
+        },
+        {
+          "date": "2027-03-11",
+          "items": []
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 12600,
+        "by_category": {
+          "flights": 5200,
+          "lodging": 4480,
+          "local_transport": 500,
+          "activities": 2420
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "יעל לא נוסעת",
+          "decision": "הטיול יוצא לארבעה מטיילים בלבד",
+          "reason": "הדרכון של יעל לא תקף מספיק זמן לשנגן, והתקציב אינו מאפשר לונדון. הדרישה שכולם יגיעו מוקלת"
+        },
+        {
+          "issue": "נגישות לדנה (עד 10 מדרגות)",
+          "decision": "מלון H-ATH-2 עם 3 מדרגות ומעלית",
+          "reason": "פעילויות עם יותר מ-10 מדרגות הוצאו"
+        },
+        {
+          "issue": "איתי צמחוני",
+          "decision": "ארוחות רק במקומות מתאימים לצמחונים",
+          "reason": "טברנה פלאקה וארוחת הגג מתאימות"
+        },
+        {
+          "issue": "התקציב האישי של רן",
+          "decision": "רן חולק חדר זוגי עם איתי",
+          "reason": "העלות המשוערת של רן כ-3,150 שקל, מתחת ל-4,500 שקל"
+        },
+        {
+          "issue": "תקציב",
+          "decision": "הסכום הכולל 12,600 שקל, מתחת ל-17,000 שקל",
+          "reason": "נותר מרווח תקציבי שאפשר להשתמש בו לפעילויות נוספות"
+        }
+      ]
+    }
+  ]
+}

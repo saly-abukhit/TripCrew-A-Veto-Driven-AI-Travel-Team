@@ -1,0 +1,120 @@
+{
+  "scenario_id": "s2",
+  "status": "feasible",
+  "destination": "ETH",
+  "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+  "transport": [
+    {
+      "transport_id": "T-ETH-F1",
+      "date": "2027-03-11",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+    },
+    {
+      "transport_id": "T-ETH-R2",
+      "date": "2027-03-15",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        { "room_type": "double", "traveler_ids": ["noa", "dana"] }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        { "room_type": "double", "traveler_ids": ["itai", "ran"] },
+        { "room_type": "single", "traveler_ids": ["yael"] }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-11",
+      "items": [
+        { "activity_id": "A-ETH-01", "start": "10:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "activity_id": "A-ETH-06", "start": "13:30", "end": "15:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "activity_id": "A-ETH-04", "start": "17:00", "end": "19:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "yael"] }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "items": [
+        { "activity_id": "A-ETH-02", "start": "08:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "activity_id": "A-ETH-06", "start": "13:30", "end": "15:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai"] }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "items": [
+        { "activity_id": "A-ETH-01", "start": "10:00", "end": "13:00", "traveler_ids": ["noa", "dana"] },
+        { "activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai"] }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "items": [
+        { "activity_id": "A-ETH-08", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "yael"] },
+        { "activity_id": "A-ETH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"] },
+        { "activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai"] }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "items": [
+        { "activity_id": "A-ETH-01", "start": "09:00", "end": "12:00", "traveler_ids": ["noa", "dana", "yael"] }
+      ]
+    }
+  ],
+  "documents": [],
+  "budget": {
+    "total": 16420,
+    "by_category": {
+      "transport": 2800,
+      "lodging": 8400,
+      "activities": 5220,
+      "documents": 0,
+      "local_transport": 0
+    }
+  },
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה שקט ואיתי רוצה חיי לילה",
+      "decision": "נועה ודנה במלון השקט על החוף (H-ETH-1), איתי, רן ויעל במלון הטיילת (H-ETH-2)",
+      "reason": "כל אחד ישן בסביבה שמתאימה לו, והעלות נשארת בתקציב"
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה לא יכולה לעלות יותר מ-10 מדרגות",
+      "decision": "בלי המצפה התת-ימי (40 מדרגות)",
+      "reason": "כל המלונות והפעילויות שנבחרו הם עד 8 מדרגות"
+    },
+    {
+      "traveler_id": "yael",
+      "issue": "הדרכון של יעל פג ב-20 במאי 2027, פחות מ-3 חודשים אחרי היציאה",
+      "decision": "בחרנו באילת ולא באתונה",
+      "reason": "אילת היא יעד בארץ ואין בה דרישת תוקף דרכון, ואתונה (שנגן) דורשת 3 חודשי תוקף"
+    },
+    {
+      "traveler_id": "ran",
+      "issue": "לרן תקרה אישית של 3,200 ש\"ח",
+      "decision": "רן בחדר זוגי משותף עם איתי ולא משתתף בכל פעילויות הערב",
+      "reason": "העלות של רן כ-2,765 ש\"ח, מתחת לתקרה"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי רוצה חיי לילה ואילו נועה ודנה מעדיפות שקט",
+      "decision": "איתי יוצא לבד או עם יעל לבר ולמועדון בערבים, ושאר הקבוצה נחה",
+      "reason": "כך כל אחד מקבל את מה שחשוב לו בלי לפגוע בשקט של נועה"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "scenario_id": "s3",
+  "status": "feasible",
+  "destination": "ETH",
+  "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+  "transport": [
+    {"transport_id": "T-ETH-F1", "date": "2027-03-21", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+    {"transport_id": "T-ETH-R2", "date": "2027-03-25", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "rooms": [
+        {"room_type": "double", "traveler_ids": ["noa", "dana"]}
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-03-21",
+      "check_out": "2027-03-25",
+      "rooms": [
+        {"room_type": "double", "traveler_ids": ["itai", "ran"]},
+        {"room_type": "single", "traveler_ids": ["yael"]}
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-21",
+      "items": [
+        {"activity_id": "A-ETH-01", "start": "09:30", "end": "12:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-06", "start": "13:00", "end": "14:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-04", "start": "17:00", "end": "19:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"]}
+      ]
+    },
+    {
+      "date": "2027-03-22",
+      "items": [
+        {"activity_id": "A-ETH-02", "start": "08:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-06", "start": "13:30", "end": "15:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"]}
+      ]
+    },
+    {
+      "date": "2027-03-23",
+      "items": [
+        {"activity_id": "A-ETH-08", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"]}
+      ]
+    },
+    {
+      "date": "2027-03-24",
+      "items": [
+        {"activity_id": "A-ETH-01", "start": "09:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai", "ran", "yael"]}
+      ]
+    },
+    {
+      "date": "2027-03-25",
+      "items": [
+        {"activity_id": "A-ETH-06", "start": "12:00", "end": "13:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+      ]
+    }
+  ],
+  "documents": [],
+  "tradeoffs": [
+    {
+      "traveler_id": "yael",
+      "issue": "הדרכון של יעל פג ב-20 במאי 2027, פחות משלושה חודשים אחרי היציאה ב-25 במרץ",
+      "decision": "לא נוסעים לאתונה, אף שהמחירים שם נמוכים יותר",
+      "reason": "יוון בנגן דורשת תוקף של 3 חודשים לפחות אחרי היציאה, ולכן יעל לא יכולה להיכנס. נבחרה אילת בגלל המחיר וכי אין בה דרישות דרכון או מסמכים"
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נועה רוצה שקט ואיתי רוצה חיי לילה",
+      "decision": "נועה ודנה במלון השקט על החוף, איתי, רן ויעל במלון בטיילת",
+      "reason": "כל אחד ישן בסביבה שמתאימה לו, ועדיין הכול בתקציב"
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "דנה לא יכולה לעלות יותר מ-10 מדרגות",
+      "decision": "בלי המצפה התת-ימי (40 מדרגות) ובלי האכסנייה (24 מדרגות)",
+      "reason": "כל המלונות והפעילויות שנבחרו הם עד 8 מדרגות"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "איתי צמחוני",
+      "decision": "כל הארוחות במסעדה הצמחונית הפרדס",
+      "reason": "מסעדות הדגים והבשר לא מתאימות לצמחוני"
+    }
+  ],
+  "budget": {
+    "total": 18850,
+    "by_category": {
+      "transport": 2800,
+      "lodging": 8400,
+      "activities": 7650,
+      "documents": 0,
+      "local_transport": 0
+    }
+  }
+}

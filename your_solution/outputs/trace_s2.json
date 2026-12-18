@@ -1,0 +1,121 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח משימה ל-5 מטיילים, תקציב 17,500 ₪; בודק את היעדים אילת, אתונה, לונדון",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "אילת: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 3,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "אילת: אומדן מינימום קבוע (טיסות+לינה+מסמכים) 6,240 ₪ מתוך 17500",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 4,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "אילת: טיסה פנימית תל אביב לאילת (בוקר) הלוך וטיסה פנימית אילת לתל אביב (ערב) חזור; מלון \"ים סוף\" (12,400 ₪)",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 5,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "אילת: 13 פעילויות ב-5 ימים",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 6,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "אילת: העלות 21,825 ₪ חורגת מהתקציב 17,500 ₪ ב-4,325 ₪; רן: העלות האישית 4,285 ₪ חורגת מהתקרה 3,200 ₪",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 7,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "אילת: איתי צמחוני ומסעדת בשרים \"האש\" לא מתאימה; דנה: המצפה התת-ימי דורש 40 מדרגות (מקסימום 10)",
+    "round": 1,
+    "destination": "ETH"
+  },
+  {
+    "step": 8,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "אילת: מחזיר לתיקון (itinerary) בעקבות הפסילות; סבב 2 מתוך 3",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 9,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "אילת: 13 פעילויות ב-5 ימים, עם תקרת פעילויות 5,100 ₪, בלי הפריטים שנפסלו",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 10,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "אילת: סה\"כ 17,430 ₪ מתוך 17,500",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 11,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "אילת: מדרגות, תזונה, שעות פתיחה, חפיפות, זמני הגעה, כרטיסים ומיטות: הכול תקין",
+    "round": 2,
+    "destination": "ETH"
+  },
+  {
+    "step": 12,
+    "agent": "guard",
+    "action": "veto",
+    "summary": "אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 15.06.2027 לפחות (3 חודשים אחרי היציאה)",
+    "round": 1,
+    "destination": "ATH"
+  },
+  {
+    "step": 13,
+    "agent": "guard",
+    "action": "approve",
+    "summary": "לונדון: דרכונים ומסמכים תקינים",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 14,
+    "agent": "budget",
+    "action": "veto",
+    "summary": "לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,500 ₪; התקרה האישית של רן היא 3,200 ₪ והעלות הנמוכה ביותר שלו/ה 4,165 ₪",
+    "round": 1,
+    "destination": "LON"
+  },
+  {
+    "step": 15,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית מוכנה: אילת, 17,430 ₪ (ציון 1996). היעד היחיד שעומד בכל האילוצים. נפסלו: אתונה: הדרכון של יעל תקף עד 20.05.2027, ובאתונה נדרש תוקף עד 15.06.2027 לפחות (3 חודשים אחרי היציאה); לונדון: העלות הנמוכה ביותר שמצאנו ללא פעילויות היא 21,305 ₪ והתקציב הוא 17,500 ₪; התקרה האישית של רן היא 3,200 ₪ והעלות הנמוכה ביותר שלו/ה 4,165 ₪",
+    "round": 2,
+    "destination": "ETH"
+  }
+]

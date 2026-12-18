@@ -1,0 +1,21 @@
+{
+  "agent": "guard",
+  "verdict": "veto",
+  "violations": [
+    {
+      "kind": "diet",
+      "target": "itinerary",
+      "traveler": "itai",
+      "item": "A-ETH-09",
+      "text": "איתי צמחוני ומסעדת בשרים \"האש\" לא מתאימה"
+    },
+    {
+      "kind": "steps_act",
+      "target": "itinerary",
+      "traveler": "dana",
+      "item": "A-ETH-03",
+      "text": "דנה: המצפה התת-ימי דורש 40 מדרגות (מקסימום 10)"
+    }
+  ],
+  "summary": "איתי צמחוני ומסעדת בשרים \"האש\" לא מתאימה; דנה: המצפה התת-ימי דורש 40 מדרגות (מקסימום 10)"
+}
