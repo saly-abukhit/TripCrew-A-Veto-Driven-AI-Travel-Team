@@ -2,11 +2,11 @@
 
 ```bash
 # מתיקיית השורש של הריפו. Python 3.8 ומעלה, בלי התקנות ובלי מפתחות.
-python3 your_solution/yourProjectCode/run.py                 # מריץ את הצוות על s1..s4 וכותב ל-your_solution/outputs/
-python3 instructions_and_data/selfValidationTool/validate.py # הבודק העצמי
-python3 your_solution/yourProjectCode/agent_tests.py         # בדיקה בודדת לכל סוכן (stage3-agents/*/test_*.json)
-python3 -m unittest discover -s your_solution/yourProjectCode/tests -v   # 10 בדיקות אוטומטיות
-python3 your_solution/yourProjectCode/run.py --llm            # אופציונלי: מודל שפה מציע מסלולים (דורש ANTHROPIC_API_KEY)
+python your_solution/yourProjectCode/run.py                 # מריץ את הצוות על s1..s4 וכותב ל-your_solution/outputs/
+python instructions_and_data/selfValidationTool/validate.py # הבודק העצמי
+python your_solution/yourProjectCode/agent_tests.py         # בדיקה בודדת לכל סוכן (stage3-agents/*/test_*.json)
+python -m unittest discover -s your_solution/yourProjectCode/tests -v   # 10 בדיקות אוטומטיות
+python your_solution/yourProjectCode/run.py --llm            # אופציונלי: מודל שפה מציע מסלולים (דורש ANTHROPIC_API_KEY)
 ```
 
 ## מבנה הקוד
