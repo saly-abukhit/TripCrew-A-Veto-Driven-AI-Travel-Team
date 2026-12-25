@@ -2,6 +2,6 @@
 
 **מה בנינו:** צוות של 5 סוכנים: `travel_agent` (מנהל) ו-4 מתמחים: `logistics` ו-`itinerary` מציעים, `budget` ו-`guard` בודקים ויכולים לפסול (וטו). הסוכנים לא מדברים ישירות, הכול עובר דרך `travel_agent` (עד 3 סבבי תיקון, הכול נרשם ב-`trace`), ואם אי אפשר לעמוד בכל האילוצים הוא עוצר ושואל את נועה, עם חלופות מלאות.
 **באיזה כלי:** Python בלבד (ספריית הסטנדרט, בלי התקנות ובלי מפתחות). הסוכנים הם קוד דטרמיניסטי עם כלים שמחשבים מחיר מדויק; יש גם מצב מודל שפה אופציונלי (`--llm`) שנבדק רק עם מודל מדומה.
-**איך מריצים:** מהשורש, `python3 your_solution/yourProjectCode/run.py`, ואז `python3 instructions_and_data/selfValidationTool/validate.py` (הבודק העצמי עובר על כל 4 התרחישים).
+**איך מריצים:** מהשורש, `python your_solution/yourProjectCode/run.py`, ואז `python instructions_and_data/selfValidationTool/validate.py` (הבודק העצמי עובר על כל 4 התרחישים).
 **תוצאות:** s1, s2, s3 `feasible` (אילת); s4 `infeasible` עם שאלה אחת לנועה ו-4 חלופות. הקבצים ב-`your_solution/outputs/`.
 **פירוט מלא** (טבלת תוצאות, מבנה הריפו, מצב מודל השפה): `your_solution/README_FULL.md`.
